@@ -1,0 +1,16 @@
+# Compiled executables
+selection-sort/c/selection_sort
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+

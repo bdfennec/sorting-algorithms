@@ -1,0 +1,65 @@
+
+Algorithme Trie_Selection
+
+Variables
+    T : Tableau[6] de Entier
+
+Procedure afficher(T: Tableau[6] de Entier)
+Variables
+    i, n : Entier
+Debut
+    n <- longueur(T)
+
+    Ecrireln("Les elements du tableau :")
+
+    Pour i de 0 à n-1 Faire
+        Ecrireln("T[", i, "] = ", T[i])
+    FinPour
+Fin
+
+
+Procedure echanger(a:^Entier, b:^Entier)
+Variables
+    temp : Entier
+Debut
+    temp <- *a
+    *a <- *b
+    *b <- temp
+Fin
+
+
+Procedure trie_selection(T: Tableau[6] de Entier)
+Variables
+    i, j, min, n : Entier
+Debut
+    n <- longueur(T)
+
+    Pour i de 0 à n-2 Faire
+        min <- i
+
+        Pour j de i+1 à n-1 Faire
+            Si T[j] < T[min] Alors
+                min <- j
+            FinSi
+        FinPour
+
+        Si min <> i Alors
+            echanger(&T[min], &T[i])
+        FinSi
+    FinPour
+Fin
+
+
+Debut
+
+    T <- [3, -5, 10, 0, 1, -7]
+
+    Ecrireln("Avant le tri :")
+    afficher(T)
+
+    trie_selection(T)
+
+    Ecrireln("\nApres le tri :")
+    afficher(T)
+
+Fin
