@@ -14,3 +14,4 @@ selection-sort/c/selection_sort
 .DS_Store
 Thumbs.db
 
+*.class
