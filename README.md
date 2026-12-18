@@ -1,16 +1,17 @@
+
 # Sorting Algorithms
 
-A collection of sorting algorithms implemented in **C** and **Algorithm Pseudocode (Algo)**.
+A collection of sorting algorithms implemented in **C**, **Java**, and **Algorithm Pseudocode (Algo)**.
 
 This project aims to demonstrate how different sorting algorithms work through clear implementations, examples, and complexity analysis.
 
 ## Available Algorithms
 
-| Algorithm | C | Algo | Status |
-|---|---|---|---|
-| Selection Sort | ✓ | ✓ | Completed |
-| Bubble Sort | — | — | Planned |
-| Insertion Sort | — | — | Planned |
+| Algorithm | C | Java | Algo | Status |
+|---|---|---|---|---|
+| Selection Sort | ✓ | ✓ | ✓ | Completed |
+| Bubble Sort | — | — | — | Planned |
+| Insertion Sort | — | — | — | Planned |
 
 ## 1. Selection Sort
 
@@ -25,6 +26,7 @@ Also known as:
 ### Implementations
 
 - [C Implementation](selection-sort/c/selection_sort.c)
+- [Java Implementation](selection-sort/java/Trie_Selection.java)
 - [Algo Pseudocode Implementation](selection-sort/algo/selection_sort.algo)
 
 ### Example
@@ -59,6 +61,16 @@ gcc -Wall -Wextra -std=c11 selection_sort.c -o selection_sort
 ./selection_sort
 ```
 
+### How to Run (Java)
+
+Requirements: JDK (Java Development Kit).
+
+```bash
+cd selection-sort/java
+javac Trie_Selection.java
+java Trie_Selection
+```
+
 ### How to Run (Algo)
 
 Requirements: Algo Compiler.
@@ -73,20 +85,26 @@ java -jar algo-compiler-1.6.0.jar selection-sort/algo/selection_sort.algo
 sorting-algorithms/
 │
 ├── README.md
+├── .gitignore
 │
 └── selection-sort/
     ├── algo/
     │   └── selection_sort.algo
     │
-    └── c/
-        └── selection_sort.c
+    ├── c/
+    │   └── selection_sort.c
+    │
+    └── java/
+        └── Trie_Selection.java
 ```
 
 ## Technologies
 
 - C
+- Java
 - Algorithm Pseudocode
 - GCC
+- JDK
 - Git and GitHub
 
 ## Future Improvements
