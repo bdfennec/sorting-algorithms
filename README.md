@@ -1,7 +1,6 @@
-
 # Sorting Algorithms
 
-A collection of sorting algorithms implemented in **C**, **Java**, and **Algorithm Pseudocode (Algo)**.
+A collection of sorting algorithms implemented in multiple programming languages, including **C**, **Java**, and **Algorithm Pseudocode (Algo)**.
 
 This project aims to demonstrate how different sorting algorithms work through clear implementations, examples, and complexity analysis.
 
@@ -63,7 +62,7 @@ gcc -Wall -Wextra -std=c11 selection_sort.c -o selection_sort
 
 ### How to Run (Java)
 
-Requirements: JDK (Java Development Kit).
+Requirements: JDK 21 or compatible Java compiler.
 
 ```bash
 cd selection-sort/java
@@ -122,4 +121,4 @@ GitHub: https://github.com/bdfennec
 
 ---
 
-This project is continuously evolving as new sorting algorithms are implemented.
+This project is continuously evolving as new sorting algorithms and language implementations are added.
